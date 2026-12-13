@@ -1,6 +1,5 @@
 """Implementation based on the template of ALIGNN."""
 
-import imp
 import random
 from pathlib import Path
 from typing import Optional
